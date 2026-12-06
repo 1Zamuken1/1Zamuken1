@@ -2,15 +2,13 @@
 
 # Hola, soy Juan Barrios
 
-### Desarrollador Backend Junior | Java & Spring Boot
+### Desarrollador Backend Junior | Python · TypeScript · Java
 
-[![GitHub followers](https://img.shields.io/github/followers/1Zamuken1?style=social)](https://github.com/1Zamuken1)
+[![Portafolio](https://img.shields.io/badge/Portafolio-portafolio--juan--barrios-8b5cf6?style=flat&logo=vercel)](https://portafolio-juan-barrios.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-juan--barrios-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/juan-barrios-a8a651274/)
 [![Email](https://img.shields.io/badge/Email-juanbarrios072%40gmail.com-red?style=flat&logo=gmail)](mailto:juanbarrios072@gmail.com)
 
-Tecnólogo en Análisis y Desarrollo de Software - SENA  
-Buscando prácticas profesionales | Disponible Julio 2026  
-Bogotá, Colombia
+Bogotá, Colombia · Disponible desde marzo de 2027 · Bogotá (híbrido o presencial) o remoto
 
 </div>
 
@@ -18,107 +16,76 @@ Bogotá, Colombia
 
 ## Sobre mí
 
-Tecnólogo en desarrollo de software especializado en backend (Java, Spring Boot) con enfoque en arquitectura y diseño de aplicaciones. Experiencia en desarrollo de APIs REST, implementación de patrones de diseño, refactorización de código legacy y optimización técnica SEO.
+Desarrollador backend junior con experiencia en Python, Django y TypeScript. En mi etapa productiva en una empresa de ciberseguridad construyo dashboards, plataformas de informes y portales que trabajan con datos reales de clientes, con pruebas automatizadas y despliegues con plan de reversión.
 
-**Áreas de especialización:**
-- Arquitectura de aplicaciones y patrones de diseño
-- Desarrollo de APIs RESTful y servicios backend
-- Spring Security y autenticación (JWT)
-- Refactoring y mantenimiento de código legacy
-- Optimización técnica SEO e integración de APIs externas
+Estudio el Tecnólogo en Análisis y Desarrollo de Software del SENA (grado previsto entre marzo y abril de 2027).
 
 ---
 
-## Tecnologías y Herramientas
+## Proyectos destacados
+
+### [GastuApp](https://github.com/1Zamuken1/GastuDjango): gestión financiera personal con IA · [Demo](https://gastu.duckdns.org/)
+
+Proyecto de grado SENA, equipo de 4 (2024 a julio de 2026).
+
+- Como Product Owner definí el stack y la arquitectura, y mantuve un diseño uniforme en las 13 apps Django del sistema.
+- Agente financiero con IA (Groq), notificaciones en tiempo real con WebSockets (Django Channels), login con Google y captura de movimientos desde correos bancarios.
+- PostgreSQL en Docker, pruebas con pytest, exportación a PDF, Excel y CSV, y despliegue en Oracle Cloud con nginx. 441 commits y 62 pull requests.
+
+**Stack:** Python, Django, PostgreSQL, Django Channels, Docker, Tailwind CSS
+
+### [Lectio](https://github.com/1Zamuken1/lectio): biblioteca de libros que se leen y se escuchan
+
+Proyecto personal, en desarrollo.
+
+- API y worker en NestJS como procesos separados, comunicados por colas en Redis, sobre PostgreSQL 17 con Prisma. API documentada con OpenAPI.
+- Pipeline de 11 etapas que convierte un EPUB en capítulos limpios y sincroniza el audio narrado oración por oración.
+- Monorepo con pnpm y Turborepo, entorno con Docker Compose.
+
+**Stack:** TypeScript, NestJS, Redis (BullMQ), PostgreSQL, Prisma, Docker, React
+
+### [SGVA Assistant](https://github.com/1Zamuken1/SGVA-Assistant): automatización del portal de prácticas del SENA
+
+- Busca y analiza ofertas con Playwright y Groq, guarda resultados en una base local para ahorrar llamadas a la API y exporta a Excel y Markdown. Empaquetado como app de escritorio con Electron.
+
+**Stack:** Node.js, Electron, Playwright, Groq
+
+---
+
+## Tecnologías
 
 ### Backend
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+
+### Datos
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 ### Frontend
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-### Bases de Datos
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### CMS y Herramientas
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)
-
----
-
-## Proyectos Destacados
-
-### GastuApp - Gestor de Finanzas con IA
-
-**Sistema de gestión financiera con integración de inteligencia artificial**
-
-- Backend en Spring Boot con patrón MVC
-- Integración de IA para asesoría financiera automatizada (GROQ API)
-- API REST con endpoints para transacciones, cálculo de balance y generación de reportes
-- Interfaz web con Thymeleaf
-
-**Stack**: Java 21, Spring Boot, Spring Data JPA, MySQL, Thymeleaf, REST APIs
-
-[Ver repositorio](https://github.com/1Zamuken1/GastuApp)
-
----
-
-### Salsamentaria - E-commerce Full-Stack
-
-**Proyecto académico: tienda online con sistema de autenticación y gestión de roles**
-
-- Backend: Spring Boot con Spring Security y JWT para autenticación
-- Frontend: Angular con Bootstrap, dashboard administrativo
-- Sistema de roles y permisos (Admin, Usuario)
-- CRUD completo de productos, pedidos y usuarios
-- Nota: Proyecto de demostración con simulación de pasarela de pago (no producción)
-
-**Stack**: Java 21, Spring Boot, Spring Security, Angular, Bootstrap, JWT, MySQL
-
-[Ver repositorio](https://github.com/1Zamuken1/taller_calidad_software_Salsamentaria)
-
----
-
-### App for Tasks - Gestor de Tareas
-
-**Aplicación de gestión de tareas con interfaz moderna**
-
-- Interfaz responsiva con React y TailwindCSS
-- CRUD completo de tareas
-- Componentes funcionales con hooks
-
-**Stack**: React, TailwindCSS, JavaScript
-
-[Ver repositorio](https://github.com/1Zamuken1/App-for-tasks)
-
----
-
-## Estadísticas de GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=1Zamuken1&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=1Zamuken1&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
+### Herramientas
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
 ---
 
 ## Actualmente
 
-Profundizando en arquitectura de software y patrones de diseño. Desarrollando proyectos con Spring Boot y preparándome para prácticas profesionales en desarrollo backend.
+Aprendiz de desarrollo de software en Security Ecosystem Knowledge (ciberseguridad, MDR), en modalidad híbrida desde septiembre de 2026. Por mi cuenta sigo construyendo Lectio para profundizar en backend: colas, procesos en segundo plano, autenticación y pruebas de integración.
 
 ---
 
@@ -126,8 +93,8 @@ Profundizando en arquitectura de software y patrones de diseño. Desarrollando p
 
 <div align="center">
 
+[![Portafolio](https://img.shields.io/badge/Portafolio-Ver_sitio-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white)](https://portafolio-juan-barrios.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-juanbarrios072%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juanbarrios072@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-juan--barrios-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-barrios-a8a651274/)
-[![GitHub](https://img.shields.io/badge/GitHub-1Zamuken1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/1Zamuken1)
 
 </div>
